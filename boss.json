@@ -1,0 +1,12 @@
+{
+  "name": "horse-ai",
+  "version": "0.1.0-alpha.1",
+  "description": "Transport-agnostic AI provider abstraction for Horse: one IAIProvider surface over Anthropic, OpenAI, and Gemini, with normalized streaming over Server-Sent Events and graceful-shutdown integration. Optional JSON-RPC facade.",
+  "mainsrc": "src/",
+  "browsingpath": "src/",
+  "homepage": "https://github.com/freitasjca/horse-ai",
+  "license": "MIT",
+  "dependencies": {
+    "github.com/HashLoad/horse": ">=3.3.13"
+  }
+}
